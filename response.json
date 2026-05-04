@@ -1,0 +1,14 @@
+{
+  "model": "claude-sonnet-4-6",
+  "role": "user",
+  "content": [
+    {
+      "type": "text",
+      "text": "Yes, it's totally feasible with your current setup."
+    }
+  ],
+  "usage": {
+    "input_tokens": 15,
+    "output_tokens": 23
+  }
+}
