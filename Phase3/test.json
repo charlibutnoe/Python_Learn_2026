@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Yang Yang",
+    "element": "aero",
+    "weapon": "sword",
+    "abilities": [
+      "crowd control",
+      "give energy to the next resonantor"
+    ]
+  },
+  {
+    "name": "Rover",
+    "element": [
+      "havoc",
+      "spectro",
+      "aero"
+    ],
+    "weapon": "sword",
+    "abilities": [
+      "healing",
+      "supporting",
+      "damage dealing"
+    ]
+  },
+  {
+    "name": "Jinhsi",
+    "element": "spectro",
+    "weapon": "broadblade",
+    "abilities": [
+      "deal massive amount of damage"
+    ]
+  }
+]
